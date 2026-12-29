@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11151a"><title>Siege Intel — Balance Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">S</span><span>SIEGE<span class="brand-light">INTEL</span></span></a><nav><a class="nav-active" href="#operators">Operators</a><a href="#updates">Latest update</a><a href="#maps">Map Intel</a><a href="#loadouts">Loadout lab</a></nav><span class="live"><i></i> BALANCE TRACKER</span></header>
+  <main>
+    <section class="hero"><div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> INTEL THAT WINS ROUNDS</div><h1>Know what<br><em>changed.</em></h1><p>Every operator. Every weapon. A clear record of the buffs, nerfs, and loadout changes shaping Siege.</p><a class="hero-cta" href="#operators">EXPLORE OPERATORS <span>↘</span></a></div><div class="hero-art" aria-hidden="true"><div class="art-grid"></div><div class="art-ring ring-one"></div><div class="art-ring ring-two"></div><div class="art-cross">+</div><div class="art-label">TACTICAL<br>BRIEFING <b>///</b></div><div class="art-number">06</div><div class="art-line"></div><div class="art-side">R6 · FIELD DATA · EST. 2015</div></div><div class="hero-index"><b>01</b><span>OPERATOR<br>DATABASE</span></div></section>
+    <section class="latest" id="updates"><div class="latest-label"><span class="pulse"></span> LATEST INTEL</div><div class="latest-main"><div class="latest-top"><span class="patch-tag">PATCH NOTES</span><span class="latest-date">Y11S3.3 · NOV 2026</span></div><h2>Mid-season balance update</h2><p>Operator gadgets and weapon stats receive targeted refinements.</p></div><button class="text-button" id="latestBtn">VIEW CHANGES <span>↗</span></button></section>
+    <section class="operators-section" id="operators"><div class="section-head"><div><div class="eyebrow"><span class="eyebrow-line"></span> THE ROSTER</div><h2>Pick an <em>operator.</em></h2></div><div class="roster-count"><b id="count">08</b><span>OPERATORS<br>IN THIS BRIEF</span></div></div>
+      <div class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search operators or weapons…" autocomplete="off"></label><div class="filters"><button class="filter active" data-filter="all">ALL <small>08</small></button><button class="filter" data-filter="attack">ATTACK <small>04</small></button><button class="filter" data-filter="defense">DEFENSE <small>04</small></button></div><select id="sort" aria-label="Sort operators"><option value="az">A — Z</option><option value="za">Z — A</option></select></div>
+      <div class="operator-grid" id="operatorGrid"></div>
+      <div class="empty hidden" id="empty">No operators found. Try a different search.</div>
+    </section>
+    <section class="map-section" id="maps"><div class="section-head"><div><div class="eyebrow"><span class="eyebrow-line"></span> MAP INTEL</div><h2>Who fits the <em>map?</em></h2></div><div class="map-note">STARTER PICKS · BASED ON COMMON TEAM NEEDS</div></div><div class="map-controls"><label for="mapSelect">SELECT MAP</label><select id="mapSelect" aria-label="Choose a Siege map"></select><span class="map-context" id="mapContext"></span></div><div class="map-picker" id="mapPicker" aria-label="Choose a map"></div><div class="map-picks" id="mapPicks"></div><p class="map-disclaimer">These are flexible starting ideas, not a fixed tier list. Site, team strategy, and your playstyle can change the best picks.</p></section>
+    <section class="loadout-section" id="loadouts"><div class="section-head"><div><div class="eyebrow"><span class="eyebrow-line"></span> LOADOUT LAB</div><h2>Build your <em>setup.</em></h2></div><div class="map-note">STARTING BUILDS · ALL OPERATORS</div></div><p class="loadout-intro">Choose an operator to see a recommended gun and a practical attachment starting point. Test recoil and swap parts to fit your style.</p><div class="loadout-picker"><label for="loadoutOperator">OPERATOR</label><select id="loadoutOperator" aria-label="Choose an operator loadout"></select><div class="loadout-custom" id="loadoutPicker"></div><div class="loadout-side" id="loadoutSide"></div></div><div class="loadout-build" id="loadoutBuild"></div><p class="loadout-note">Attachment slots differ by weapon. Suggestions show common starting choices; use only parts available on the selected gun. These are community-style recommendations, not a guaranteed best setup.</p></section>
+    <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SIEGE<span class="brand-light">INTEL</span></span></a><span>COMMUNITY BALANCE TRACKER · DATA FROM OFFICIAL PATCH NOTES</span><a href="https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates" target="_blank" rel="noreferrer">UBISOFT PATCH NOTES ↗</a></footer>
+  </main>
+  <div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalName"><button class="close" id="closeModal" aria-label="Close">×</button><div id="modalContent"></div></section></div>
+  <script src="app.js"></script>
+</body></html>
+
+
+
+
